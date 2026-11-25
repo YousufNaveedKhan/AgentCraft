@@ -12,8 +12,8 @@ client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
 # Primary + Fallback models
 MODELS = [
-    "gemini-3.8-flash",
-    "gemini-3.5-flash-lite"
+    "gemini-3.6-flash",
+    "gemini-3.1-flash-lite"
 ]
 
 
@@ -105,8 +105,22 @@ response = generate_with_fallback(
     )
 )
 
+response2 = generate_with_fallback(
+    contents="Mujhe 15kg k liye shipping cost btao",
+    config=types.GenerateContentConfig(
+        tools=[get_weather, calculate_shipping]
+    )
+)
+
 if response:
     print("\nAI Response:")
     print(response.text)
+else:
+    print("\nAll models failed. Response nahi mil saka!")
+
+    
+if response2:
+    print("\nAI Response:")
+    print(response2.text)
 else:
     print("\nAll models failed. Response nahi mil saka!")

@@ -1,0 +1,4 @@
+google-genai
+numpy
+python-dotenv
+streamlit
