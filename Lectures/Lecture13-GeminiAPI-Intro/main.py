@@ -32,7 +32,7 @@ def classify_message(text, retries=3):
             print(f"Attempt {attempt + 1} fail hui: {e}")
             time.sleep(2)
 
-        return None
+    return None
 
 result = classify_message("Mera order 5 din se nahin aaya hai.. bohot zaroori hai!")
 print(f"[{result["urgency"]}] {result["category"]} --- {result["reason"]}")

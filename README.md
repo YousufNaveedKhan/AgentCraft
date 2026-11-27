@@ -12,14 +12,13 @@ A 2-month, career-oriented course that takes students from Python fundamentals t
 - AI API integration (Google Gemini) with structured output
 - Workflow automation with n8n
 - AI Agent architecture: tools, memory, and reasoning loops
-- Retrieval-Augmented Generation (RAG) with a local vector database
-- Human-in-the-loop automation design
+- Retrieval-Augmented Generation (RAG) over real documents (HTML/PDF)
+- Multi-interface deployment: console, Streamlit, and Discord
 
-By the end of the course, students deliver three portfolio-ready, GitHub-hosted projects:
+By the end of the course, students deliver two portfolio-ready, GitHub-hosted projects:
 
-1. **Smart Lead Intake & AI Triage Pipeline** — a Python automation pipeline combining data processing, an AI classification step, and real-time notifications.
-2. **Domain Knowledge Agent** — an AI Agent with RAG-based retrieval, custom tools, and memory.
-3. **Capstone: End-to-End Business Automation System** — a full Agentic AI system combining every skill from the course.
+1. **Smart Lead Intake & AI Triage Pipeline (Project 1)** — a Python automation pipeline combining data processing, an AI classification step, and real-time email notifications.
+2. **Final Capstone: Domain-Specific AI Agent** — a RAG-powered AI Agent with custom tools and memory, deployed through a Streamlit web UI and/or a Discord bot, built on a knowledge base extracted from real documents.
 
 ## Repository Structure
 
@@ -40,4 +39,4 @@ Lectures/
 
 ## Tech Stack
 
-Python 3, VS Code, Git & GitHub, REST APIs, Google Gemini API, n8n, Google Sheets API, Telegram Bot API, Chroma (vector database).
+Python 3, VS Code, Git & GitHub, REST APIs, Google Gemini API (`google-genai`), n8n, Gmail SMTP, Discord Bot API, Streamlit, BeautifulSoup & pdfplumber (document parsing).
